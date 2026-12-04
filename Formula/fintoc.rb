@@ -1,9 +1,9 @@
 class Fintoc < Formula
   desc "CLI for the Fintoc API"
   homepage "https://github.com/fintoc-com/fintoc-cli"
-  url "https://registry.npmjs.org/@fintoc/cli/-/cli-0.11.0.tgz"
-  version "0.11.0"
-  sha256 "f3b9367fad8e6525c4ddeff35f124d80689a3ecaf862e847de4c12d0a3bbac53"
+  url "https://registry.npmjs.org/@fintoc/cli/-/cli-0.12.0.tgz"
+  version "0.12.0"
+  sha256 "58d1372f775323ba48c35b004e267859c51178fbf0c4e0d3a53a8d7ea00368bb"
   license "BSD-3-Clause"
 
   depends_on "node"
